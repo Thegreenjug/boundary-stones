@@ -1,0 +1,152 @@
+{
+  "dc.pbf": {
+    "url": "https://download.bbbike.org/osm/bbbike/WashingtonDC/WashingtonDC.osm.pbf",
+    "bytes": 65401272,
+    "sha256": "3f98bde1d7626ca7c78b511c2ae1dc3c0e6ae38137c5ef7ca030fcf0ffb2b305"
+  },
+  "district.pbf": {
+    "url": "https://download.geofabrik.de/north-america/us/district-of-columbia-latest.osm.pbf",
+    "bytes": 21144630,
+    "sha256": "f4fcc878323209ef48fe354338dea78398eb329764c248c97f8d44abb1f51f0b"
+  },
+  "stones": {
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/42/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+    "bytes": 28401,
+    "sha256": "190f4b7b23dbae92cf2778bf7451c061e093f8721acd93643c75abc42f3c1c47"
+  },
+  "arlington": {
+    "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Park_Polygons/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+    "bytes": 1471973,
+    "sha256": "8ac316e0619650b8c23744ee506b621e8a497a63c28bb96b29364c4c24595f65"
+  },
+  "alexandria": {
+    "url": "https://permittinggispublic2.alexandriava.gov/server/rest/services/alxEnergovBaseMap/MapServer/24/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+    "bytes": 1103855,
+    "sha256": "d78ff394cc32f14392552d091b4a0d790618589a92e38a2102bf97f01dae8e54"
+  },
+  "nhdarea": {
+    "url": "https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/9/query?geometry=-77.27%2C38.74%2C-76.94%2C39.02&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&geometryPrecision=6&f=geojson",
+    "bytes": 4180873,
+    "sha256": "ea80c866d4f446bdd5bb3ad1b5c8a78e0d2e8c8397dacc8bab75b7b318f167a2"
+  },
+  "dem00": {
+    "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=302000,4290000,314000,4300000&bboxSR=26918&imageSR=26918&size=600,500&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "bytes": 1312039,
+    "sha256": "bada192e239f3b96fd8885222faf6d7872c87e5c24dc0497801a1bd0f1e2aa39"
+  },
+  "dem01": {
+    "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=302000,4300000,314000,4310000&bboxSR=26918&imageSR=26918&size=600,500&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "bytes": 1312039,
+    "sha256": "0b556d3496ac6703936114d71211bacec77c0f4af4c9efaab225189383582643"
+  },
+  "dem02": {
+    "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=302000,4310000,314000,4320000&bboxSR=26918&imageSR=26918&size=600,500&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "bytes": 1312039,
+    "sha256": "7f29577e6f489fdc5d5ec6e791419afba0f63acca5949965a7afb725a6df41af"
+  },
+  "dem10": {
+    "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=314000,4290000,326000,4300000&bboxSR=26918&imageSR=26918&size=600,500&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "bytes": 1312039,
+    "sha256": "de83a17fadc0361a1d78aaee94dc5a6c8cbff4e6639bf23510dbb4c8bc931082"
+  },
+  "dem11": {
+    "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=314000,4300000,326000,4310000&bboxSR=26918&imageSR=26918&size=600,500&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "bytes": 1312039,
+    "sha256": "c4e4f1f141b8fed996725f1fa59d7d7a20b59ea87a30d77bdf4b0fe3b3c77155"
+  },
+  "dem12": {
+    "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=314000,4310000,326000,4320000&bboxSR=26918&imageSR=26918&size=600,500&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "bytes": 1312039,
+    "sha256": "ecba173926e7b00b7a6736e39fe021fd02f3be1036aaa2accfb7a23782c1f82a"
+  },
+  "dem20": {
+    "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=326000,4290000,338000,4300000&bboxSR=26918&imageSR=26918&size=600,500&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "bytes": 1312039,
+    "sha256": "7cbfab6f26c3d16f058ef0e63e0c6915a901680fb8e111e19986d6a8e99e2cc9"
+  },
+  "dem21": {
+    "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=326000,4300000,338000,4310000&bboxSR=26918&imageSR=26918&size=600,500&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "bytes": 1312039,
+    "sha256": "ddcd9e35c2170f526c31df898849d343e43d9ae801a1c6914dffbc344ee758df"
+  },
+  "dem22": {
+    "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=326000,4310000,338000,4320000&bboxSR=26918&imageSR=26918&size=600,500&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "bytes": 1312039,
+    "sha256": "644fd265b025ab23e3f525098a349c37cda7cfc7807dec627adeea2a991105d9"
+  },
+  "ellicott": {
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd385:g3850:g3850:ct001435/full/3800,/0/default.jpg",
+    "bytes": 1980718,
+    "sha256": "44b504ce1336d72a762fc89deb6910e10a89c842eec2a138f1f88ee2454dc44d"
+  },
+  "reference-loc.json": {
+    "url": "https://www.loc.gov/resource/g3850.ct001435/?fo=json",
+    "bytes": 43117,
+    "sha256": "bdad3e518eef28c93eb93cc3a5efbf551e89e212fd4bdf7fad81787d8d4cf1b3"
+  },
+  "view.png": {
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_HISTORICAL/View_DC_WebMercator/MapServer/export?bbox=-8589000,4693000,-8560000,4716500&size=3300,2674&format=png&f=image",
+    "bytes": 1076434,
+    "sha256": "116bca97473eedaa0f511b799a8490c02a3af9fbc2d9e28158200051a4d127ec"
+  },
+  "bsite": {
+    "url": "https://boundarystones.org/",
+    "bytes": 48641,
+    "sha256": "edac5a6dc50c2df4a58b3f8944b3819914d4569c0c85eb7d8f8b9c40fbb7018f"
+  },
+  "se4": {
+    "url": "https://boundarystones.org/view.php?stone=SE4",
+    "bytes": 4661,
+    "sha256": "aecbd2625a38b27b19d07111cea4c8509e11ad2759dc573980e6bad3c804a5fb"
+  },
+  "ne1": {
+    "url": "https://boundarystones.org/view.php?stone=NE1",
+    "bytes": 3673,
+    "sha256": "666c547942724f1fb84aa876d4fc52655130ed45d42dec6e2ee057d4ad056b4f"
+  },
+  "se8": {
+    "url": "https://boundarystones.org/view.php?stone=SE8",
+    "bytes": 6081,
+    "sha256": "5fd2b7c7a587c25493073af04e7ba5d435f8f4c771dbc288399eab95575e6ef0"
+  },
+  "sw2": {
+    "url": "https://boundarystones.org/view.php?stone=SW2",
+    "bytes": 3484,
+    "sha256": "89ef1e3e21e767043ee92aa979a8d77c0d94c6080aed2ed5bc3c71103c72c9e4"
+  },
+  "south": {
+    "url": "https://boundarystones.org/view.php?stone=SOUTH",
+    "bytes": 4891,
+    "sha256": "881f180d256b61402adbc42c3df7bb2a3fee05297daf28602fe690de16e944ad"
+  },
+  "nw4": {
+    "url": "https://boundarystones.org/view.php?stone=NW4",
+    "bytes": 3438,
+    "sha256": "bf287ea4193286578be69d511feaf6e775afed50273f923fd4ddac4517721dd5"
+  },
+  "south0": {
+    "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=302000,4285000,314000,4290000&bboxSR=26918&imageSR=26918&size=600,250&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "bytes": 656599,
+    "sha256": "8dc3d54cdc6240f85eede95ddb0ae19913c09aeaa526c967a53013d58e9a1a98"
+  },
+  "south1": {
+    "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=314000,4285000,326000,4290000&bboxSR=26918&imageSR=26918&size=600,250&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "bytes": 656599,
+    "sha256": "71120f04ca31c81ce259434dc23ec5a68766e457c6cad513279c30e5036954ba"
+  },
+  "south2": {
+    "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=326000,4285000,338000,4290000&bboxSR=26918&imageSR=26918&size=600,250&format=tiff&pixelType=F32&interpolation=RSP_BilinearInterpolation&f=image",
+    "bytes": 656599,
+    "sha256": "1bbff4b49b780b852346b9f148623da7f0efbe21c972c4c040cc09ce2692a080"
+  },
+  "nhdarea-south": {
+    "url": "https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/9/query?geometry=-77.28%2C38.68%2C-76.85%2C38.76&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&geometryPrecision=6&f=geojson",
+    "bytes": 1734357,
+    "sha256": "b0f51186835afffc48567a3465c7d144023ecb6b60a7c6a29d09aaf0b0039f04"
+  },
+  "nhdwater-south": {
+    "url": "https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/12/query?geometry=-77.28%2C38.68%2C-76.85%2C38.76&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&geometryPrecision=6&f=geojson",
+    "bytes": 414694,
+    "sha256": "d69ce5511e47eb389f5c3660209877763af154f19246b27015975611f2e929da"
+  }
+}
